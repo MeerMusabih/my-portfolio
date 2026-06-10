@@ -3,3 +3,4 @@ I am a Software Engineering student.
 I am interested in Web Development, Game Development, and Artificial Intelligence.
 I am learning Git and GitHub.
 I enjoy developing software projects.
+I am continuously improving my software development skills.
